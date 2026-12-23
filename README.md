@@ -1,52 +1,75 @@
-# Paper collage film
+# Paper Collage Film
 
-A Claude Code skill by @Aygramm_ on X. It makes explainer films in a 3D paper-collage look: halftone newsprint cut-outs, torn edges, real shadows, ransom-note letters, and a camera that dives through the holes. This is the look of "The Mona Lisa: the empty wall".
+**Turn a true story into a short film made of torn paper.**
+
+This Claude Code skill builds explainer videos in real 3D paper: newsprint cut-outs, ripped edges, soft shadows and ransom-note letters. A hand tears the hero off the wall, and the camera dives through the hole it leaves behind.
 
 ![Frames from The Mona Lisa: the empty wall](references/look.jpg)
 
-## Install
+*Frames from "The Mona Lisa: the empty wall", the 50-second film that set the style.*
+
+Published and maintained by **Mahammad Wahab** ([@MahammadWahab540](https://github.com/MahammadWahab540)).
+
+## Quick start
+
+**1. Install the skill**
 
 ```bash
 git clone https://github.com/MahammadWahab540/vox-papper ~/.claude/skills/paper-collage-film
 ```
 
-Keep the folder name `paper-collage-film`, because the skill's commands use that path. Then start a new Claude Code session.
+Keep the folder name `paper-collage-film`. The skill's commands depend on it.
 
-## Use
+**2. Start a new Claude Code session**
 
-Ask Claude:
+**3. Ask for a film**
 
-> Make a collage explainer about ...
+> Make a collage explainer about the man who sold the Eiffel Tower.
 
-Claude writes the script first, then builds a look test and a storyboard. It waits for your OK at each of these steps. Films can be 16:9 or 9:16.
+It works best with true stories that have a twist: history, crime, inventions, or how a company began.
 
-## What you need
+## How a film gets made
 
-- ffmpeg
-- Python with `numpy scipy opencv-python pillow rembg onnxruntime`
-- Node.js with `playwright`
-- Chrome or Edge
-- bash (Git Bash on Windows)
-- For the voice, either an ElevenLabs key in `ELEVENLABS_API_KEY` (uses credits) or Kokoro, which is free and runs on your computer
+1. **Script.** Claude writes and fact-checks a 40-55 second story. *You approve it.*
+2. **Look test.** Claude builds the main shot, so you can judge the style early. *You approve it.*
+3. **Storyboard.** You see every shot, plus the cost of any pictures or voice. *You approve it before any credits are spent.*
+4. **Voice, build and sound.** Every shot is timed to the spoken words.
+5. **Final video.** You get a 1080p file at 60 fps, in 16:9 or 9:16.
 
-## What is inside
+## Requirements
+
+| Tool | Notes |
+|---|---|
+| ffmpeg | Makes the video and audio files |
+| Python | With `numpy scipy opencv-python pillow rembg onnxruntime` |
+| Node.js | With `playwright` |
+| Chrome or Edge | Draws the 3D scenes |
+| bash | On Windows, use Git Bash |
+
+Claude checks for these the first time and tells you before installing anything that is missing.
+
+**Choose a voice:**
+- **ElevenLabs:** uses your credits. Set your key in `ELEVENLABS_API_KEY`.
+- **Kokoro:** free, and runs on your own computer.
+
+## What's inside
 
 | Path | What it holds |
 |---|---|
 | `SKILL.md` | The instructions Claude follows |
 | `new.sh` | Starts a new film project |
-| `template/` | The film engine, starter film, and scripts for pictures, voice, sound and export |
-| `assets/` | People seen from behind, loose hats and a hand, all in 1900-1915 dress |
+| `template/` | The film engine, a starter film, and scripts for pictures, voice, sound and export |
+| `assets/` | 19 people seen from behind, loose hats and a hand, dressed for 1900-1915 |
 | `references/` | The Mona Lisa film's code, script, storyboard and image prompts |
 
-No music or sound effects are included. `SKILL.md` says where to find free ones.
+Music and sound effects are not included. `SKILL.md` says where to find free ones.
 
-## Credits and licences
+## Licences and image sources
 
-**Use it** for your own films, paid work included. Please don't resell the skill itself.
+Use the skill for your own films, including paid work. Please don't resell the skill itself.
 
-- People A to G: cut from Agence Rol press photos of Paris, August 1911, public domain, via Wikimedia Commons.
-- People H to S, the loose hats and the hand: made with an image model for this film. They are not real people.
-- three.js: MIT licence.
+- **People A to G:** cut from Agence Rol press photos of Paris, August 1911. Public domain, via Wikimedia Commons.
+- **People H to S, the hats and the hand:** made with an image model. They are not real people.
+- **three.js:** MIT licence.
 
-Photos you download yourself have their own licences. Check each one, and credit it when it asks.
+Photos you download yourself have their own licences. Check each one, and give credit when it asks for it.
