@@ -1,6 +1,6 @@
 # Paper collage film
 
-A Claude Code skill, published in this repo by **Mahammad Wahab** ([@MahammadWahab540](https://github.com/MahammadWahab540)). Original skill by @Aygramm_ on X.
+A Claude Code skill, published in this repo by **Mahammad Wahab** ([@MahammadWahab540](https://github.com/MahammadWahab540)).
 
 It makes explainer films in a 3D paper-collage look: halftone newsprint cut-outs, torn edges, real shadows, ransom-note letters, and a camera that dives through the holes. This is the look of "The Mona Lisa: the empty wall".
 
@@ -46,7 +46,6 @@ No music or sound effects are included. `SKILL.md` says where to find free ones.
 ## Credits and licences
 
 - Repo owner and maintainer: Mahammad Wahab ([@MahammadWahab540](https://github.com/MahammadWahab540))
-- Original skill: @Aygramm_ on X
 
 **Use it** for your own films, paid work included. Please don't resell the skill itself.
 
